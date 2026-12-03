@@ -432,7 +432,6 @@ func (s *openapiWaf) openapiWafHandler(ctx *fasthttp.RequestCtx) error {
 					// received response status was not found in the OpenAPI spec
 					ctx.SetUserValue(web.ResponseStatusNotFound, true)
 				}
-				return nil
 			}
 
 			s.logger.Error().
